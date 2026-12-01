@@ -485,6 +485,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
+- <img src="https://superbotapp.ai/icon.png" height="14" alt="SuperBot Logo" /> **[SuperBot](https://superbotapp.ai/docs/mcp)** - Official remote MCP server (Streamable HTTP, OAuth 2.1 PKCE) for website and e-commerce customer support. Inspect shopper conversations, surface unanswered training gaps, review leads, and add approved trained answers from Claude, ChatGPT, Cursor, or Codex.
 
 <br />
 
